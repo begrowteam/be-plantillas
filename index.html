@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Plantillas BeGrow, regalos para la comunidad</title><meta name="description" content="Dos plantillas de páginas web para usar con Claude. Elige la que te guste, navégala y descárgala."><meta name="theme-color" content="#111111"><meta property="og:title" content="Plantillas BeGrow: elige, descarga y usa con Claude"><meta property="og:description" content="Dos diseños de página listos para adaptar a tu negocio. Un regalo de BeGrow Team."><meta property="og:type" content="website"><meta property="og:url" content="https://begrowteam.github.io/be-plantillas/?v=3"><meta property="og:image" content="https://begrowteam.github.io/be-plantillas/assets/og-begrow2.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Lora:ital@1&display=swap">
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Plantillas BeGrow, regalos para la comunidad</title><meta name="description" content="Dos plantillas de páginas web para usar con Claude. Elige la que te guste, navégala y descárgala."><meta name="theme-color" content="#111111"><meta property="og:title" content="Plantillas BeGrow: elige, descarga y usa con Claude"><meta property="og:description" content="Dos diseños de página listos para adaptar a tu negocio. Un regalo de BeGrow Team."><meta property="og:type" content="website"><meta property="og:url" content="https://begrowteam.github.io/be-plantillas/?v=4"><meta property="og:image" content="https://begrowteam.github.io/be-plantillas/assets/og-begrow2.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Lora:ital@1&display=swap">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}html,body{overflow-x:hidden;max-width:100%}body{font-family:Montserrat,system-ui,sans-serif;background:#fff;color:#111;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
@@ -12,7 +12,7 @@ a{color:inherit;text-decoration:none}
 .cov{min-width:0;max-width:100%;width:100%;display:flex;flex-direction:column;border:2px solid #111;border-radius:24px;background:#fff;padding:14px;cursor:pointer;text-align:left;font:inherit;color:#111;transition:transform .25s,box-shadow .25s}
 .cov:hover,.cov:focus-visible{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.14)}
 .cov .vid{position:relative;aspect-ratio:1280/620;border-radius:14px;overflow:hidden;background:#000}
-.cov video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cov video,.cov .vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .cov .tx{padding:22px 10px 10px}
 .cov small{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:#111;color:#fff;border-radius:99px;padding:7px 14px;margin-bottom:14px}
 .cov h2{font-size:clamp(24px,2.6vw,38px);line-height:1.05;font-weight:800;margin-bottom:10px}
@@ -44,10 +44,10 @@ footer{background:#111;padding:28px;text-align:center;font-size:13px;opacity:.7}
 <div class="elige"><h1>Elige el template de página web <em>que más te guste</em> y aplícalo en tu negocio.</h1><p>Toca el diseño para navegarlo completo.</p></div>
 <div class="duo">
 <button class="cov" data-n="punto" aria-label="Abrir el diseño A">
-<div class="vid"><video muted loop playsinline autoplay preload="auto" poster="assets/punto-poster.jpg"><source src="assets/punto.mp4" type="video/mp4"></video></div>
+<div class="vid"><img src="assets/punto-anim.webp" alt="Vista animada del diseño" width="640" height="310" decoding="async"></div>
 <div class="tx"><small>Diseño A</small><h2>Moderno y en blanco y negro</h2><p>Blanco y negro con naranja, animación 3D del producto y mucho aire. Ideal para vender un producto físico o una tecnología.</p><span class="go">Navegar el diseño A →</span></div></button>
 <button class="cov" data-n="casa" aria-label="Abrir el diseño B">
-<div class="vid"><video muted loop playsinline autoplay preload="auto" poster="assets/casa-poster.jpg"><source src="assets/casa.mp4" type="video/mp4"></video></div>
+<div class="vid"><img src="assets/casa-anim.webp" alt="Vista animada del diseño" width="640" height="310" decoding="async"></div>
 <div class="tx"><small>Diseño B</small><h2>Colorido y con movimiento</h2><p>Azul intenso, letra elegante y platos grandes que cobran vida al bajar. Ideal para restaurantes, cafés y todo negocio que vende comida o productos.</p><span class="go">Navegar el diseño B →</span></div></button>
 </div></div>
 <section class="pasos" id="descargar">
@@ -73,5 +73,5 @@ function cerrar(){v.classList.remove('on');fr.src='about:blank';document.body.st
 document.querySelectorAll('.cov').forEach(b=>b.onclick=()=>abrir(b.dataset.n));
 document.getElementById('atras').onclick=cerrar;addEventListener('keydown',e=>{if(e.key==='Escape'&&v.classList.contains('on'))cerrar()});
 const h=location.hash.slice(1);if(D[h])abrir(h);
-document.querySelectorAll('video').forEach(x=>x.play().catch(()=>{}));
+
 </script></body></html>
